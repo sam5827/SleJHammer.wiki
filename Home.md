@@ -6,3 +6,6 @@ The aim of this project is to create a simple to use, yet full-featured, set of 
 
 ## Brainstorming
 
+## User Stories
+1. As a develop, I want to be able to identify which methods take the longest to run, so that I can optimise my code.
+
