@@ -6,3 +6,4 @@ The aim of this project is to create a simple to use, yet full-featured, set of 
 
 ## Brainstorming
 
+- Are we bothered about seeing execution paths?  
